@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Villaseñor Eventos · Wedding &amp; Event Planner en Guadalajara</title>
+<meta name="description" content="Diseñamos momentos que se recuerdan. Bodas, eventos sociales, eventos corporativos y activación de equipos en Guadalajara.">
+<meta property="og:title" content="Villaseñor Eventos · Wedding &amp; Event Planner">
+<meta property="og:description" content="Diseñamos momentos que se recuerdan. Bodas, eventos sociales y corporativos en Guadalajara.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;family=Montserrat:wght@300;400;500&amp;family=Pinyon+Script&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F1E8}
+html{scroll-behavior:smooth}
+a{color:#1C1C1C}a:hover{color:#55634F}
+*{box-sizing:border-box}
+.ve-links{display:flex}
+.ve-gal{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ve-btn{transition:background-color .3s ease,color .3s ease,border-color .3s ease}
+.ve-btn-dark:hover{background:#55634F;color:#F5F1E8;border-color:#55634F}
+.ve-btn-line:hover{background:#1C1C1C;color:#F5F1E8}
+.ve-card{transition:transform .5s ease,box-shadow .5s ease}
+.ve-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(28,28,28,.08)}
+.ve-field:focus{outline:2px solid #B8975A;outline-offset:2px}
+@keyframes veFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.ve-fade{animation:veFade .8s ease both}
+.ve-fade2{animation:veFade .8s ease .25s both}
+.ve-fade3{animation:veFade .8s ease .5s both}
+.ve-burger{display:none}
+.ve-mobile-menu{display:none}
+.ve-mobile-menu a:hover{background:#E8E5DF}
+@media (max-width:760px){.ve-links{display:none}.ve-burger{display:inline-flex}.ve-mobile-menu{display:flex}.ve-nav-cta{display:none !important}.ve-gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.ve-fade,.ve-fade2,.ve-fade3{animation:none}html{scroll-behavior:auto}}
+</style>
+<style>.ve-mobile-menu[hidden]{display:none !important}</style>
+</head>
+<body>
+<div style="font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif; font-weight: 300; color: #1C1C1C; background: #F5F1E8; line-height: 1.7; font-size: 16px; position: relative">
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(245,241,232,0.94); border-bottom: 1px solid rgba(184,151,90,0.45); backdrop-filter: blur(6px)">
+<nav aria-label="Principal" style="max-width: 1200px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="#inicio" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #1C1C1C">
+<img src="logo.svg" alt="" style="width: 34px; height: 34px; object-fit: contain">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: 19px; letter-spacing: 0.04em">Villaseñor Eventos</span>
+</a>
+<div class="ve-links" style="align-items: center; gap: 28px; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400">
+<a href="#servicios" style="text-decoration: none">Servicios</a>
+<a href="#proceso" style="text-decoration: none">Cómo trabajamos</a>
+<a href="#paquetes" style="text-decoration: none">Paquetes</a>
+<a href="#galeria" style="text-decoration: none">Galería</a>
+<a href="#promocion" style="text-decoration: none">Promoción</a>
+<a href="#contacto" style="text-decoration: none">Contacto</a>
+</div>
+<a class="ve-btn ve-btn-dark ve-nav-cta" href="https://wa.me/523320559037?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20para%20mi%20evento" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 20px; background: #1C1C1C; color: #F5F1E8; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400">Agenda tu cita</a>
+<button class="ve-burger" type="button" id="ve-burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="ve-menu" style="align-items: center; justify-content: center; width: 48px; height: 48px; padding: 0; background: transparent; border: 1px solid #1C1C1C; border-radius: 2px; color: #1C1C1C; cursor: pointer">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</button>
+</nav>
+<div id="ve-menu" hidden class="ve-mobile-menu" style="flex-direction: column; border-top: 1px solid rgba(184,151,90,0.45); padding: 8px 20px 20px; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400">
+<a href="#servicios" style="text-decoration: none; min-height: 48px; display: flex; align-items: center; padding: 0 8px; border-bottom: 1px solid rgba(184,151,90,0.3)">Servicios</a>
+<a href="#proceso" style="text-decoration: none; min-height: 48px; display: flex; align-items: center; padding: 0 8px; border-bottom: 1px solid rgba(184,151,90,0.3)">Cómo trabajamos</a>
+<a href="#paquetes" style="text-decoration: none; min-height: 48px; display: flex; align-items: center; padding: 0 8px; border-bottom: 1px solid rgba(184,151,90,0.3)">Paquetes</a>
+<a href="#galeria" style="text-decoration: none; min-height: 48px; display: flex; align-items: center; padding: 0 8px; border-bottom: 1px solid rgba(184,151,90,0.3)">Galería</a>
+<a href="#promocion" style="text-decoration: none; min-height: 48px; display: flex; align-items: center; padding: 0 8px; border-bottom: 1px solid rgba(184,151,90,0.3)">Promoción</a>
+<a href="#contacto" style="text-decoration: none; min-height: 48px; display: flex; align-items: center; padding: 0 8px; border-bottom: 1px solid rgba(184,151,90,0.3)">Contacto</a>
+<a class="ve-btn ve-btn-dark" href="https://wa.me/523320559037?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20para%20mi%20evento" target="_blank" rel="noopener" style="margin-top: 16px; display: flex; align-items: center; justify-content: center; min-height: 52px; background: #1C1C1C; color: #F5F1E8; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; font-size: 12px; letter-spacing: 0.2em">Agenda tu cita</a>
+</div>
+</header>
+
+<!-- INICIO -->
+<section id="inicio" style="padding: 56px 20px 72px">
+<div style="max-width: 1100px; margin: 0 auto; border: 1px solid #B8975A; padding: 10px">
+<div style="border: 1px solid rgba(184,151,90,0.55); padding: clamp(48px, 8vw, 104px) clamp(20px, 5vw, 64px); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px; background: #F5F1E8">
+<img class="ve-fade" src="logo.svg" alt="Logotipo de Villaseñor Eventos" style="width: clamp(110px, 16vw, 168px); height: auto; margin-bottom: 12px">
+<p class="ve-fade2" style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 400; color: #55634F">Wedding &amp; Event Planner · Guadalajara</p>
+<h1 class="ve-fade2" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: clamp(40px, 6.2vw, 80px); line-height: 1.1; max-width: 14ch; text-wrap: balance">Diseñamos momentos que se recuerdan</h1>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 12px; width: 180px">
+<span style="flex: 1; height: 1px; background: #B8975A"></span>
+<span style="width: 7px; height: 7px; background: #B8975A; transform: rotate(45deg)"></span>
+<span style="flex: 1; height: 1px; background: #B8975A"></span>
+</div>
+<p class="ve-fade3" style="margin: 0; max-width: 520px; font-size: 17px; text-wrap: pretty">Bodas, eventos sociales y corporativos cuidados en cada detalle, para que tú solo te dediques a disfrutar.</p>
+<div class="ve-fade3" style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 8px">
+<a class="ve-btn ve-btn-dark" href="https://wa.me/523320559037?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20para%20mi%20evento" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; background: #1C1C1C; color: #F5F1E8; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400">Agenda tu cita</a>
+<a class="ve-btn ve-btn-line" href="#servicios" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; background: transparent; color: #1C1C1C; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400">Ver servicios</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" style="background: #E8E5DF; padding: clamp(64px, 9vw, 112px) 20px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 400; color: #55634F">Servicios</p>
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.15; text-wrap: balance">Tu evento, cuidado en cada detalle</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
+
+<article class="ve-card" style="background: #FFFFFF; border: 1px solid rgba(184,151,90,0.6); padding: 8px">
+<div style="border: 1px solid rgba(184,151,90,0.35); padding: 40px 30px; display: flex; flex-direction: column; gap: 16px; height: 100%">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#B8975A" stroke-width="1.2"><circle cx="15" cy="22" r="9"></circle><circle cx="25" cy="22" r="9"></circle><path d="M20 6l3 4h-6z"></path></svg>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.2">Bodas</h3>
+<p style="margin: 0; text-wrap: pretty">Del primer sí al último baile. Planeación integral o coordinación del día, con un concepto que hable de ustedes.</p>
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; color: #55634F">Planeación · Diseño · Coordinación</p>
+</div>
+</article>
+
+<article class="ve-card" style="background: #FFFFFF; border: 1px solid rgba(184,151,90,0.6); padding: 8px">
+<div style="border: 1px solid rgba(184,151,90,0.35); padding: 40px 30px; display: flex; flex-direction: column; gap: 16px; height: 100%">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#B8975A" stroke-width="1.2"><path d="M20 4v6M20 30v6M4 20h6M30 20h6M9 9l4 4M27 27l4 4M31 9l-4 4M13 27l-4 4"></path><circle cx="20" cy="20" r="4"></circle></svg>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.2">Eventos sociales</h3>
+<p style="margin: 0; text-wrap: pretty">XV años, bautizos, aniversarios y celebraciones familiares con la calidez y el orden que merecen.</p>
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; color: #55634F">XV años · Bautizos · Aniversarios</p>
+</div>
+</article>
+
+<article class="ve-card" style="background: #FFFFFF; border: 1px solid rgba(184,151,90,0.6); padding: 8px">
+<div style="border: 1px solid rgba(184,151,90,0.35); padding: 40px 30px; display: flex; flex-direction: column; gap: 16px; height: 100%">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#B8975A" stroke-width="1.2"><circle cx="20" cy="12" r="4"></circle><circle cx="9" cy="16" r="3"></circle><circle cx="31" cy="16" r="3"></circle><path d="M12 32c0-5 3.5-9 8-9s8 4 8 9M3 30c0-4 2.6-7 6-7M37 30c0-4-2.6-7-6-7"></path></svg>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.2">Eventos corporativos y activación de equipos</h3>
+<p style="margin: 0; text-wrap: pretty">Lanzamientos, convenciones y dinámicas de integración que conectan a tu equipo con el propósito de tu empresa.</p>
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; color: #55634F">Lanzamientos · Convenciones · Integración</p>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- CÓMO TRABAJAMOS -->
+<section id="proceso" style="padding: clamp(64px, 9vw, 112px) 20px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 400; color: #55634F">Cómo trabajamos</p>
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.15; text-wrap: balance">Cuatro pasos hacia tu celebración</h2>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 40px 32px">
+<li style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #B8975A; padding-top: 24px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 40px; line-height: 1; color: #55634F">01</span>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 24px">Conversamos</h3>
+<p style="margin: 0; text-wrap: pretty">Agendamos una cita para conocer tu idea, la fecha, el número de invitados y lo que imaginas.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #B8975A; padding-top: 24px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 40px; line-height: 1; color: #55634F">02</span>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 24px">Diseñamos la propuesta</h3>
+<p style="margin: 0; text-wrap: pretty">Creamos el concepto, el presupuesto y la selección de proveedores a tu medida.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #B8975A; padding-top: 24px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 40px; line-height: 1; color: #55634F">03</span>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 24px">Coordinamos cada detalle</h3>
+<p style="margin: 0; text-wrap: pretty">Nos encargamos de proveedores, tiempos y logística, y te mantenemos al tanto en todo momento.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #B8975A; padding-top: 24px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 40px; line-height: 1; color: #55634F">04</span>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 24px">Disfrutas tu evento</h3>
+<p style="margin: 0; text-wrap: pretty">El gran día estamos ahí, cuidando que todo fluya mientras tú vives el momento.</p>
+</li>
+</ol>
+</div>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria" style="background: #E8E5DF; padding: clamp(64px, 9vw, 112px) 20px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 400; color: #55634F">Galería</p>
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.15; text-wrap: balance">Momentos que hemos cuidado</h2>
+</div>
+<div class="ve-gal" style="display: grid; gap: clamp(10px, 1.6vw, 20px)">
+<figure style="margin: 0; aspect-ratio: 4 / 5; background: #9FAE97; border: 1px solid rgba(184,151,90,0.5); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 12px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: clamp(16px, 2vw, 22px)">Foto del evento</span>
+<figcaption style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500">Boda</figcaption>
+</figure>
+<figure style="margin: 0; aspect-ratio: 4 / 5; background: #F5F1E8; border: 1px solid rgba(184,151,90,0.5); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 12px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: clamp(16px, 2vw, 22px)">Foto del evento</span>
+<figcaption style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: #55634F">XV años</figcaption>
+</figure>
+<figure style="margin: 0; aspect-ratio: 4 / 5; background: #9FAE97; border: 1px solid rgba(184,151,90,0.5); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 12px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: clamp(16px, 2vw, 22px)">Foto del evento</span>
+<figcaption style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500">Corporativo</figcaption>
+</figure>
+<figure style="margin: 0; aspect-ratio: 4 / 5; background: #F5F1E8; border: 1px solid rgba(184,151,90,0.5); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 12px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: clamp(16px, 2vw, 22px)">Foto del evento</span>
+<figcaption style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: #55634F">Montaje y decoración</figcaption>
+</figure>
+<figure style="margin: 0; aspect-ratio: 4 / 5; background: #9FAE97; border: 1px solid rgba(184,151,90,0.5); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 12px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: clamp(16px, 2vw, 22px)">Foto del evento</span>
+<figcaption style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500">Bautizo</figcaption>
+</figure>
+<figure style="margin: 0; aspect-ratio: 4 / 5; background: #F5F1E8; border: 1px solid rgba(184,151,90,0.5); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 12px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: clamp(16px, 2vw, 22px)">Foto del evento</span>
+<figcaption style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: #55634F">Activación de equipos</figcaption>
+</figure>
+</div>
+<div style="display: flex; justify-content: center">
+<a class="ve-btn ve-btn-line" href="https://www.instagram.com/villasenor.eventos/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; color: #1C1C1C; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400">Ver más en Instagram</a>
+</div>
+</div>
+</section>
+
+<!-- PAQUETES -->
+<section id="paquetes" style="padding: clamp(64px, 9vw, 112px) 20px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 400; color: #55634F">Paquetes</p>
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.15; text-wrap: balance">Elige cuánto quieres delegar</h2>
+<p style="margin: 0; max-width: 560px; text-wrap: pretty">Desde la coordinación del gran día hasta la planeación completa. Cada paquete se ajusta a tu evento.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; align-items: stretch">
+
+<article class="ve-card" style="background: #FFFFFF; border: 1px solid rgba(184,151,90,0.6); padding: 8px">
+<div style="border: 1px solid rgba(184,151,90,0.35); padding: 40px 30px; display: flex; flex-direction: column; gap: 18px; height: 100%">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: #55634F">Ya tienes todo contratado</p>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.2">Coordinación del día</h3>
+<p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 22px">Desde [PRECIO]</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; border-top: 1px solid rgba(184,151,90,0.5); padding-top: 18px">
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #B8975A">◆</span>Revisión de proveedores y contratos</li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #B8975A">◆</span>Cronograma detallado del evento</li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #B8975A">◆</span>Coordinación en sitio el día del evento</li>
+</ul>
+<a class="ve-btn ve-btn-line" href="https://wa.me/523320559037?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20paquete%20Coordinaci%C3%B3n%20del%20d%C3%ADa" target="_blank" rel="noopener" style="margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; color: #1C1C1C; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400">Pedir información</a>
+</div>
+</article>
+
+<article class="ve-card" style="background: #1C1C1C; color: #F5F1E8; border: 1px solid #B8975A; padding: 8px">
+<div style="border: 1px solid rgba(184,151,90,0.6); padding: 40px 30px; display: flex; flex-direction: column; gap: 18px; height: 100%">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: #D9C9A3">De principio a fin</p>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.2">Planeación integral</h3>
+<p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 22px">Desde [PRECIO]</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; border-top: 1px solid rgba(184,151,90,0.6); padding-top: 18px">
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #B8975A">◆</span>Concepto y diseño de tu evento</li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #B8975A">◆</span>Presupuesto y selección de proveedores</li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #B8975A">◆</span>Seguimiento durante toda la planeación</li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #B8975A">◆</span>Coordinación en sitio el día del evento</li>
+</ul>
+<a class="ve-btn" href="https://wa.me/523320559037?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20paquete%20Planeaci%C3%B3n%20integral" target="_blank" rel="noopener" style="margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; background: #F5F1E8; color: #1C1C1C; border: 1px solid #F5F1E8; border-radius: 2px; text-decoration: none; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400">Pedir información</a>
+</div>
+</article>
+
+<article class="ve-card" style="background: #FFFFFF; border: 1px solid rgba(184,151,90,0.6); padding: 8px">
+<div style="border: 1px solid rgba(184,151,90,0.35); padding: 40px 30px; display: flex; flex-direction: column; gap: 18px; height: 100%">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: #55634F">Para empresas</p>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.2">Corporativo y activación</h3>
+<p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 22px">Cotización a tu medida</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; border-top: 1px solid rgba(184,151,90,0.5); padding-top: 18px">
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #B8975A">◆</span>Lanzamientos y convenciones</li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #B8975A">◆</span>Dinámicas de integración de equipos</li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #B8975A">◆</span>Logística, proveedores y montaje</li>
+</ul>
+<a class="ve-btn ve-btn-line" href="https://wa.me/523320559037?text=Hola%2C%20quiero%20cotizar%20un%20evento%20corporativo" target="_blank" rel="noopener" style="margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; color: #1C1C1C; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400">Solicitar cotización</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section id="testimonios" style="background: #E8E5DF; padding: clamp(64px, 9vw, 112px) 20px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 400; color: #55634F">Testimonios</p>
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.15; text-wrap: balance">Lo que dicen nuestros clientes</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
+<figure style="margin: 0; background: #F5F1E8; border: 1px solid rgba(184,151,90,0.6); padding: 36px 30px; display: flex; flex-direction: column; gap: 18px">
+<span aria-hidden="true" style="font-family: 'Playfair Display', Georgia, serif; font-size: 56px; line-height: 0.6; color: #B8975A">“</span>
+<blockquote style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 19px; line-height: 1.5">[Testimonio real de una pareja o cliente]</blockquote>
+<figcaption style="font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: #55634F">[Nombre] · Boda</figcaption>
+</figure>
+<figure style="margin: 0; background: #F5F1E8; border: 1px solid rgba(184,151,90,0.6); padding: 36px 30px; display: flex; flex-direction: column; gap: 18px">
+<span aria-hidden="true" style="font-family: 'Playfair Display', Georgia, serif; font-size: 56px; line-height: 0.6; color: #B8975A">“</span>
+<blockquote style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 19px; line-height: 1.5">[Testimonio real de una familia o cliente]</blockquote>
+<figcaption style="font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: #55634F">[Nombre] · XV años</figcaption>
+</figure>
+<figure style="margin: 0; background: #F5F1E8; border: 1px solid rgba(184,151,90,0.6); padding: 36px 30px; display: flex; flex-direction: column; gap: 18px">
+<span aria-hidden="true" style="font-family: 'Playfair Display', Georgia, serif; font-size: 56px; line-height: 0.6; color: #B8975A">“</span>
+<blockquote style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 19px; line-height: 1.5">[Testimonio real de una empresa]</blockquote>
+<figcaption style="font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: #55634F">[Empresa] · Corporativo</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- PROMOCIÓN DEL MES -->
+<section id="promocion" style="padding: clamp(64px, 9vw, 112px) 20px">
+<div style="max-width: 980px; margin: 0 auto; background: #9FAE97; padding: 10px">
+<div style="border: 1px solid #F5F1E8; padding: clamp(40px, 6vw, 72px) clamp(20px, 5vw, 64px); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 500; color: #1C1C1C">Promoción del mes</p>
+<p style="margin: 0; font-family: 'Pinyon Script', cursive; font-size: clamp(44px, 6vw, 64px); line-height: 1; color: #1C1C1C">Celebra</p>
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 4.2vw, 48px); line-height: 1.15; text-wrap: balance">[Nombre de la promoción]</h2>
+<p style="margin: 0; max-width: 520px; font-size: 17px; font-weight: 400">[Beneficio: por ejemplo, el descuento o el servicio incluido]</p>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 12px; width: 140px">
+<span style="flex: 1; height: 1px; background: #1C1C1C"></span>
+<span style="width: 6px; height: 6px; background: #1C1C1C; transform: rotate(45deg)"></span>
+<span style="flex: 1; height: 1px; background: #1C1C1C"></span>
+</div>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500">Vigencia: [fecha de inicio] al [fecha de término]</p>
+<a class="ve-btn ve-btn-dark" href="https://wa.me/523320559037?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20la%20promoci%C3%B3n%20del%20mes" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; margin-top: 8px; background: #1C1C1C; color: #F5F1E8; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400">Aparta tu fecha</a>
+<p style="margin: 0; font-size: 12px; font-weight: 400">Aplican restricciones. Sujeto a disponibilidad de fecha.</p>
+</div>
+</div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" style="background: #E8E5DF; padding: clamp(64px, 9vw, 112px) 20px">
+<div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: clamp(40px, 6vw, 80px)">
+
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 400; color: #55634F">Contacto</p>
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.15; text-wrap: balance">Platiquemos de tu evento</h2>
+<p style="margin: 0; max-width: 440px; text-wrap: pretty">Escríbenos y agendamos una cita para conocer tu idea. Atendemos en Guadalajara y su zona metropolitana.</p>
+<div style="display: flex; flex-direction: column; gap: 12px; margin-top: 8px">
+<a class="ve-btn ve-btn-line" href="https://wa.me/523320559037" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 0 20px; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; color: #1C1C1C; background: #F5F1E8">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1z"></path><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.4 1.6c-3.6.2-7.5-3.7-7.3-7.3l1.6-.4.8 1.8z"></path></svg>
+<span style="display: flex; flex-direction: column; line-height: 1.3"><span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500">WhatsApp</span><span style="font-size: 16px">33 2055 9037</span></span>
+</a>
+<a class="ve-btn ve-btn-line" href="https://www.instagram.com/villasenor.eventos/" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 0 20px; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; color: #1C1C1C; background: #F5F1E8">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="0.6"></circle></svg>
+<span style="display: flex; flex-direction: column; line-height: 1.3"><span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500">Instagram</span><span style="font-size: 16px">@villasenor.eventos</span></span>
+</a>
+<a class="ve-btn ve-btn-line" href="https://www.facebook.com/share/1FoAFUbWYA/" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 0 20px; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; color: #1C1C1C; background: #F5F1E8">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M14 8h2.5V4.5H14A4 4 0 0 0 10 8.5V11H7.5v3.5H10v6h3.5v-6H16l.5-3.5h-3V9a1 1 0 0 1 1-1z"></path></svg>
+<span style="display: flex; flex-direction: column; line-height: 1.3"><span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500">Facebook</span><span style="font-size: 16px">Villaseñor Eventos</span></span>
+</a>
+<div style="display: flex; align-items: center; gap: 14px; min-height: 48px; padding: 0 20px">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1C1C1C" stroke-width="1.4"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+<span style="font-size: 16px">Guadalajara, Jalisco</span>
+</div>
+</div>
+</div>
+
+<form id="ve-form" style="flex: 1 1 380px; min-width: 0; background: #FFFFFF; border: 1px solid rgba(184,151,90,0.6); padding: 8px">
+<div style="border: 1px solid rgba(184,151,90,0.35); padding: clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 18px">
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 26px">Cuéntanos de tu evento</h3>
+<p style="margin: 0; font-size: 14px">Llena los datos y te abrimos WhatsApp con tu mensaje listo.</p>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500">Nombre
+<input class="ve-field" type="text" id="f-nombre" name="nombre" placeholder="Tu nombre" style="font: inherit; font-size: 16px; letter-spacing: normal; text-transform: none; font-weight: 300; min-height: 48px; padding: 0 14px; border: 1px solid #B5AFA4; border-radius: 2px; background: #F5F1E8; color: #1C1C1C">
+</label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500">Tipo de evento
+<select class="ve-field" id="f-tipo" name="tipo" style="font: inherit; font-size: 16px; letter-spacing: normal; text-transform: none; font-weight: 300; min-height: 48px; padding: 0 12px; border: 1px solid #B5AFA4; border-radius: 2px; background: #F5F1E8; color: #1C1C1C">
+<option value="Boda">Boda</option>
+<option value="XV años">XV años</option>
+<option value="Bautizo">Bautizo</option>
+<option value="Aniversario">Aniversario</option>
+<option value="Otro evento social">Otro evento social</option>
+<option value="Evento corporativo">Evento corporativo</option>
+<option value="Activación de equipos">Activación de equipos</option>
+</select>
+</label>
+<div style="display: flex; flex-wrap: wrap; gap: 18px">
+<label style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500">Fecha tentativa
+<input class="ve-field" type="date" id="f-fecha" name="fecha" style="font: inherit; font-size: 16px; letter-spacing: normal; text-transform: none; font-weight: 300; min-height: 48px; padding: 0 12px; border: 1px solid #B5AFA4; border-radius: 2px; background: #F5F1E8; color: #1C1C1C">
+</label>
+<label style="flex: 1 1 150px; display: flex; flex-direction: column; gap: 6px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500">Invitados
+<input class="ve-field" type="number" inputmode="numeric" min="1" id="f-invitados" name="invitados" placeholder="Aprox." style="font: inherit; font-size: 16px; letter-spacing: normal; text-transform: none; font-weight: 300; min-height: 48px; padding: 0 14px; border: 1px solid #B5AFA4; border-radius: 2px; background: #F5F1E8; color: #1C1C1C">
+</label>
+</div>
+<a class="ve-btn ve-btn-dark" id="f-enviar" href="https://wa.me/523320559037" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; margin-top: 6px; background: #1C1C1C; color: #F5F1E8; border: 1px solid #1C1C1C; border-radius: 2px; text-decoration: none; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400">Enviar por WhatsApp</a>
+</div>
+</form>
+
+</div>
+</section>
+
+<!-- PIE -->
+<footer style="background: #1C1C1C; color: #F5F1E8; padding: 64px 20px 40px">
+<div style="max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px">
+<img src="logo-claro.svg" alt="Villaseñor Eventos" style="width: 72px; height: auto">
+<p style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 22px; letter-spacing: 0.04em">Villaseñor Eventos</p>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 12px; width: 140px">
+<span style="flex: 1; height: 1px; background: #B8975A"></span>
+<span style="width: 6px; height: 6px; background: #B8975A; transform: rotate(45deg)"></span>
+<span style="flex: 1; height: 1px; background: #B8975A"></span>
+</div>
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400">Wedding &amp; Event Planner · Guadalajara, Jalisco</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; font-size: 14px">
+<a href="https://wa.me/523320559037" target="_blank" rel="noopener" style="color: #F5F1E8; min-height: 44px; display: inline-flex; align-items: center">WhatsApp</a>
+<a href="https://www.instagram.com/villasenor.eventos/" target="_blank" rel="noopener" style="color: #F5F1E8; min-height: 44px; display: inline-flex; align-items: center">Instagram</a>
+<a href="https://www.facebook.com/share/1FoAFUbWYA/" target="_blank" rel="noopener" style="color: #F5F1E8; min-height: 44px; display: inline-flex; align-items: center">Facebook</a>
+</div>
+<p style="margin: 0; font-size: 12px; color: #CFC9BC">© 2026 Villaseñor Eventos</p>
+</div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a href="https://wa.me/523320559037?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20para%20mi%20evento" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" style="position: fixed; right: 18px; bottom: 18px; z-index: 30; width: 58px; height: 58px; border-radius: 50%; background: #1C1C1C; border: 1px solid #B8975A; display: flex; align-items: center; justify-content: center; color: #F5F1E8; box-shadow: 0 10px 24px rgba(28,28,28,0.22)">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1z"></path><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.4 1.6c-3.6.2-7.5-3.7-7.3-7.3l1.6-.4.8 1.8z"></path></svg>
+</a>
+
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('ve-burger');
+  var menu = document.getElementById('ve-menu');
+  function setOpen(open) {
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  }
+  btn.addEventListener('click', function () { setOpen(menu.hidden); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+
+  var form = document.getElementById('ve-form');
+  var link = document.getElementById('f-enviar');
+  function val(id) { return document.getElementById(id).value.trim(); }
+  function update() {
+    var msg = 'Hola, me gustaría información para mi evento.';
+    if (val('f-nombre')) msg += '\nNombre: ' + val('f-nombre');
+    msg += '\nTipo de evento: ' + val('f-tipo');
+    if (val('f-fecha')) msg += '\nFecha tentativa: ' + val('f-fecha');
+    if (val('f-invitados')) msg += '\nInvitados aprox.: ' + val('f-invitados');
+    link.href = 'https://wa.me/523320559037?text=' + encodeURIComponent(msg);
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  update();
+})();
+</script>
+</body>
+</html>
